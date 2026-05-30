@@ -1,4 +1,4 @@
-import { ArrowBigLeft, ArrowBigRight, BrushCleaning, CaseSensitive, CheckCircleIcon, Circle, Eraser, Highlighter, Image as LucideImage, LineDotRightHorizontalIcon, Pen, Redo, Redo2, Square, SquareRadical, Triangle, Undo, Undo2, X, Ellipsis, Maximize2, Save, SaveAll, PlusSquare, Edit, Import } from "lucide-preact";
+import { ArrowBigLeft, ArrowBigRight, BrushCleaning, CaseSensitive, CheckCircleIcon, Circle, Eraser, Highlighter, Image as LucideImage, LineDotRightHorizontalIcon, Pen, Redo2, Square, Triangle, Undo2, X, Ellipsis, Save, Edit, Import } from "lucide-preact";
 import { useRef, useState } from "preact/hooks";
 import { useEffect } from "preact/hooks";
 import { type Tool, type ColorsState, type Page, type HistoryRecord } from "./types";
@@ -67,10 +67,6 @@ export function Board({ name } : { name: string | null }) {
     "Courier New",
     "Comic Sans MS"
   ]
-  const cursors = {
-    text: 'text',
-    pen: ''
-  }
   const drawImage = () => {
     const ctx = backgroundBoard.current?.getContext("2d")
     if (!ctx || !sourceImageRef.current || !backgroundBoard.current) return
